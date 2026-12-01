@@ -507,7 +507,7 @@ position: absolute;
 @media (max-width: 600px) {
     .notebook { width: 98vw; }
 }
-@media (max-width: 600px) and (orientation: portrait) {
+@media (max-width: 700px) and (orientation: portrait) {
     .rotate-hint { display: block; }  
 }
 .rotate-hint{
