@@ -11,6 +11,74 @@ body {
     justify-content: center;   
     align-items: center;
 }
+
+
+h1{
+    font-family: "Caveat", cursive;
+    left: -70%;
+    bottom: 520%;
+    position: absolute;
+    font-optical-sizing: auto;
+    color: #3D3B3B;
+    font-size: clamp(26px, 3vw, 36px);
+    font-weight: 400;
+    font-style:normal;
+    line-height: normal;
+    text-align: center;
+    z-index: 1;
+    transform: translate(-50%, -50%);  /* centers text, note to self, read more about this */
+    margin: 0;
+    white-space: nowrap; 
+}
+.page1text{
+    font-family: "Caveat", cursive;
+    position: absolute;
+    font-optical-sizing: auto;
+    color: #3D3B3B;
+    font-style:normal;
+    line-height: normal;
+    text-align: center;
+    left: 11%;
+    top: 74%;                      /* first line inside the note box */
+    transform: translateY(-100%);  /* bottom of the text sits on the line */
+    font-size: clamp(24px, 2.7cqw, 32px);
+    z-index: 1;
+    margin: 0;
+
+}
+.page1text2{
+    font-family: "Caveat", cursive;
+    position: absolute;
+    font-optical-sizing: auto;
+    color: #3D3B3B;
+    font-style:normal;
+    line-height: normal;
+    text-align: center;
+    left: 11%;
+    top: 85%;                      /* first line inside the note box */
+    transform: translateY(-100%);  /* bottom of the text sits on the line */
+    font-size: clamp(24px, 2.7cqw, 32px);
+    z-index: 1;
+    margin: 0;
+
+}
+.page2text{
+    font-family: "Caveat", cursive;
+    position: absolute;
+    font-optical-sizing: auto;
+    color: #3D3B3B;
+    font-style:normal;
+    line-height: normal;
+    text-align: center;
+    z-index: 2;
+    margin: 0;
+    white-space: nowrap;
+    left: 30%;
+    top: 65%;                    
+    transform: translateY(-100%);
+    font-size: clamp(24px, 2.7cqw, 32px);
+
+}
 .notebook {
     width: min(90vw, 1100px);
     position: relative;
