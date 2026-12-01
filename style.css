@@ -39,8 +39,8 @@ h1{
     line-height: normal;
     text-align: center;
     left: 11%;
-    top: 74%;                      /* first line inside the note box */
-    transform: translateY(-100%);  /* bottom of the text sits on the line */
+    top: 74%;                      
+    transform: translateY(-100%);  
     font-size: clamp(24px, 2.7cqw, 32px);
     z-index: 1;
     margin: 0;
@@ -55,8 +55,8 @@ h1{
     line-height: normal;
     text-align: center;
     left: 11%;
-    top: 85%;                      /* first line inside the note box */
-    transform: translateY(-100%);  /* bottom of the text sits on the line */
+    top: 85%;                      
+    transform: translateY(-100%);  
     font-size: clamp(24px, 2.7cqw, 32px);
     z-index: 1;
     margin: 0;
@@ -499,15 +499,23 @@ position: absolute;
 }
 
 @media (max-width: 600px) {
-    .page1text, .page1text2, .page2text { font-size: clamp(8px, 2.3cqw, 30px); }
-    h1 { font-size: clamp(14px, 6.4cqw, 36px); }
+    .page1text, .page1text2, .page2text { 
+        font-size: clamp(8px, 2.3cqw, 30px); 
+    }
+    h1{ 
+        font-size: clamp(14px, 6.4cqw, 36px); 
+    }
 }
 @media (max-width: 600px) {
     .notebook .arrow-prev,
-    .notebook .arrow-next {min-width: 44px; }
+    .notebook .arrow-next {
+        min-width: 44px; 
+    }
 }
 @media (max-width: 600px) {
-    .notebook { width: 98vw; }
+    .notebook {
+        width: 98vw; 
+    }
 }
 .rotate-hint{
     display: none;
@@ -527,5 +535,6 @@ position: absolute;
     white-space: nowrap;
 }
 @media (max-width: 700px) and (orientation: portrait) {
-    .rotate-hint { display: block; }  
+    .rotate-hint {display: block; 
+    }  
 }
