@@ -15,8 +15,9 @@ body {
 
 h1{
     font-family: "Caveat", cursive;
-    left: -70%;
-    bottom: 520%;
+    left: 47%;
+    top: 40%;
+    transform: translate(-50%, -50%);
     position: absolute;
     font-optical-sizing: auto;
     color: #3D3B3B;
@@ -26,7 +27,6 @@ h1{
     line-height: normal;
     text-align: center;
     z-index: 1;
-    transform: translate(-50%, -50%);  /* centers text, note to self, read more about this */
     margin: 0;
     white-space: nowrap; 
 }
@@ -80,6 +80,7 @@ h1{
 
 }
 .notebook {
+    container-type: inline-size;
     width: min(90vw, 1100px);
     position: relative;
     aspect-ratio: 662 / 451;
@@ -448,6 +449,7 @@ position: absolute;
     background-repeat: no-repeat;
 }
 .frontcover{
+    container-type: inline-size;
     height: min(90vh, 1400px);
     position: relative;
     max-width: 90vw;
@@ -507,9 +509,6 @@ position: absolute;
 @media (max-width: 600px) {
     .notebook { width: 98vw; }
 }
-@media (max-width: 700px) and (orientation: portrait) {
-    .rotate-hint { display: block; }  
-}
 .rotate-hint{
     display: none;
     position: fixed;
@@ -526,4 +525,7 @@ position: absolute;
     color: #3D3B3B;
     text-align: center;
     white-space: nowrap;
+}
+@media (max-width: 700px) and (orientation: portrait) {
+    .rotate-hint { display: block; }  
 }
