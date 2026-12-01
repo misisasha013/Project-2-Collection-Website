@@ -79,6 +79,7 @@ h1{
     font-size: clamp(24px, 2.7cqw, 32px);
 
 }
+
 .notebook {
     container-type: inline-size;
     width: min(90vw, 1100px);
@@ -503,7 +504,7 @@ position: absolute;
         font-size: clamp(8px, 2.3cqw, 30px); 
     }
     h1{ 
-        font-size: clamp(14px, 6.4cqw, 36px); 
+        font-size: clamp(14px, 6.4cqw, 24px); 
     }
 }
 @media (max-width: 600px) {
